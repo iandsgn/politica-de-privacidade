@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Política de Privacidade</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidade</h1>
+  <p>
+    Este aplicativo utiliza a API do Meta (Facebook/Instagram) apenas para enviar e receber mensagens 
+    entre usuários e a página vinculada.
+  </p>
+  <p>
+    Não coletamos, armazenamos ou compartilhamos dados pessoais além das informações já disponíveis 
+    na plataforma Meta.
+  </p>
+  <p>
+    Se tiver dúvidas, entre em contato: <a href="mailto:seuemail@dominio.com">seuemail@dominio.com</a>
+  </p>
+</body>
+</html>
